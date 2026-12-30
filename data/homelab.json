@@ -15,27 +15,27 @@
       "name": "Ariadne",
       "up": true,
       "uptimeText": "8d",
-      "cpu": 5,
-      "mem": 31,
-      "memText": "1.2 / 3.9 GB",
-      "disk": 50,
-      "diskText": "27 / 60 GB"
+      "cpu": 7,
+      "mem": 34,
+      "memText": "1.4 / 3.9 GB",
+      "disk": 51,
+      "diskText": "28 / 60 GB"
     },
     {
       "name": "Dionysus",
       "up": true,
       "uptimeText": "2d",
       "cpu": 7,
-      "mem": 14,
-      "memText": "2.6 / 19 GB",
+      "mem": 13,
+      "memText": "2.5 / 19 GB",
       "disk": 71,
-      "diskText": "105 / 158 GB"
+      "diskText": "106 / 158 GB"
     },
     {
       "name": "Tartarus",
       "up": true,
       "uptimeText": "2d",
-      "cpu": 1,
+      "cpu": 0,
       "mem": 7,
       "memText": "0.4 / 6.2 GB",
       "disk": 60,
