@@ -1,0 +1,40 @@
+name: Update README
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # Every 6 hours, off the hour when Actions is busiest
+  push:
+    branches: [main]
+    paths: [data/homelab.json] # Pushed daily by the homelab
+  workflow_dispatch:
+
+concurrency: update-readme
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+
+      - name: Refresh the live sections
+        run: node scripts/update.ts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      # Runs even if one source failed, so the others still land.
+      - name: Commit if anything changed
+        if: ${{ !cancelled() }}
+        run: |
+          git add README.md assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update README"
+          git pull --rebase
+          git push
