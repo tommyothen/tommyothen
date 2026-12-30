@@ -154,11 +154,11 @@ Glowberry is my solo project, built with agents. PRs are welcome, and so is anyo
 <summary>🔀 Latest merged pull requests</summary>
 <!-- PULL_REQUESTS:START -->
 <ul>
+  <li><a href="https://github.com/tommyothen/tommyothen/pull/1">tommyothen#1</a> Rebuild README with live sections</li>
   <li><a href="https://github.com/glowberry-mc/glowberry/pull/732">glowberry#732</a> fix(server): send the outer ring of chunks to players</li>
   <li><a href="https://github.com/glowberry-mc/glowberry/pull/731">glowberry#731</a> fix(server): let thrown projectiles hit boats and minecarts</li>
   <li><a href="https://github.com/glowberry-mc/glowberry/pull/730">glowberry#730</a> feat(xtask): measure how quickly new land reaches a flying player</li>
   <li><a href="https://github.com/glowberry-mc/glowberry/pull/728">glowberry#728</a> chore(xtask): share the startup benchmark's helpers and catch late server crashes</li>
-  <li><a href="https://github.com/glowberry-mc/glowberry/pull/725">glowberry#725</a> fix(server): let arrows and tridents hit boats and minecarts</li>
 </ul>
 <!-- PULL_REQUESTS:END -->
 </details>
@@ -193,6 +193,6 @@ Glowberry is my solo project, built with agents. PRs are welcome, and so is anyo
 <!-- UPDATED:START -->
 <i>This README is updated automatically through GitHub Actions</i>
 <br/>
-<i>Last updated: 30 Dec 2026, 15:21 UTC · Checks every 6 hours</i>
+<i>Last updated: 30 Dec 2026, 15:33 UTC · Checks every 6 hours</i>
 <!-- UPDATED:END -->
 </div>
