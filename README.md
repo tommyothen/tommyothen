@@ -154,11 +154,11 @@ Glowberry is my solo project, built with agents. PRs are welcome, and so is anyo
 <summary>🔀 Latest merged pull requests</summary>
 <!-- PULL_REQUESTS:START -->
 <ul>
-  <li><a href="https://github.com/glowberry-mc/glowberry/pull/739">glowberry#739</a> ci: compare Glowberry with vanilla every night</li>
-  <li><a href="https://github.com/tommyothen/tommyothen/pull/1">tommyothen#1</a> Rebuild README with live sections</li>
-  <li><a href="https://github.com/glowberry-mc/glowberry/pull/732">glowberry#732</a> fix(server): send the outer ring of chunks to players</li>
-  <li><a href="https://github.com/glowberry-mc/glowberry/pull/731">glowberry#731</a> fix(server): let thrown projectiles hit boats and minecarts</li>
-  <li><a href="https://github.com/glowberry-mc/glowberry/pull/730">glowberry#730</a> feat(xtask): measure how quickly new land reaches a flying player</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/748">glowberry#748</a> fix(world): keep warning while chunks are unsaved</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/743">glowberry#743</a> fix(world): keep builds when a chunk fails to save as it unloads</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/747">glowberry#747</a> fix(mobs): stop some mobs despawning too soon in daylight</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/745">glowberry#745</a> ci: use one codegen unit for published Linux downloads</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/744">glowberry#744</a> perf(world): drop generation definitions once they are parsed</li>
 </ul>
 <!-- PULL_REQUESTS:END -->
 </details>
@@ -193,6 +193,6 @@ Glowberry is my solo project, built with agents. PRs are welcome, and so is anyo
 <!-- UPDATED:START -->
 <i>This README is updated automatically through GitHub Actions</i>
 <br/>
-<i>Last updated: 31 Dec 2026, 07:00 UTC · Checks every 6 hours</i>
+<i>Last updated: 31 Dec 2026, 12:24 UTC · Checks every 6 hours</i>
 <!-- UPDATED:END -->
 </div>
