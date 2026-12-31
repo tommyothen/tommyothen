@@ -142,7 +142,7 @@ I've been a full-stack developer making applications, scripts, and fun projects 
 <!-- PROJECTS:START -->
 <table>
   <tr><th>Project</th><th>What it is</th><th>Last push</th></tr>
-  <tr><td><a href="https://github.com/glowberry-mc/glowberry">glowberry</a></td><td>A Minecraft Java Edition server in Rust, built for low RAM and ready for ported mods</td><td>30 Dec 2026</td></tr>
+  <tr><td><a href="https://github.com/glowberry-mc/glowberry">glowberry</a></td><td>A Minecraft Java Edition server in Rust, built for low RAM and ready for ported mods</td><td>31 Dec 2026</td></tr>
   <tr><td><a href="https://github.com/tommyothen/stroopy">stroopy</a></td><td>Local voice typing for Linux. Hold a key, talk, and tidy text lands at your cursor. In beta.</td><td>30 Dec 2026</td></tr>
   <tr><td><a href="https://github.com/tommyothen/uwu.land">uwu.land</a></td><td>A small front and backend for a url shortener</td><td>28 Dec 2026</td></tr>
 </table>
@@ -193,6 +193,6 @@ Glowberry is my solo project, built with agents. PRs are welcome, and so is anyo
 <!-- UPDATED:START -->
 <i>This README is updated automatically through GitHub Actions</i>
 <br/>
-<i>Last updated: 31 Dec 2026, 00:35 UTC · Checks every 6 hours</i>
+<i>Last updated: 31 Dec 2026, 06:28 UTC · Checks every 6 hours</i>
 <!-- UPDATED:END -->
 </div>
