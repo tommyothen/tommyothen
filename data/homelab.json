@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "machines": [
     {
       "name": "Zeus",
       "up": true,
-      "uptimeText": "6d",
+      "uptimeText": "7d",
       "cpu": 2,
-      "mem": 22,
-      "memText": "7.4 / 34 GB",
+      "mem": 24,
+      "memText": "8.0 / 34 GB",
       "disk": 85,
-      "diskText": "787 / 982 GB"
+      "diskText": "782 / 982 GB"
     },
     {
       "name": "Ariadne",
       "up": true,
       "uptimeText": "8d",
-      "cpu": 7,
-      "mem": 34,
-      "memText": "1.4 / 3.9 GB",
+      "cpu": 1,
+      "mem": 33,
+      "memText": "1.3 / 3.9 GB",
       "disk": 51,
       "diskText": "28 / 60 GB"
     },
@@ -25,11 +25,11 @@
       "name": "Dionysus",
       "up": true,
       "uptimeText": "2d",
-      "cpu": 7,
+      "cpu": 6,
       "mem": 13,
-      "memText": "2.5 / 19 GB",
-      "disk": 71,
-      "diskText": "106 / 158 GB"
+      "memText": "2.4 / 19 GB",
+      "disk": 73,
+      "diskText": "108 / 158 GB"
     },
     {
       "name": "Tartarus",
