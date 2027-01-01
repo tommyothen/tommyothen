@@ -142,7 +142,7 @@ I've been a full-stack developer making applications, scripts, and fun projects 
 <!-- PROJECTS:START -->
 <table>
   <tr><th>Project</th><th>What it is</th><th>Last push</th></tr>
-  <tr><td><a href="https://github.com/glowberry-mc/glowberry">glowberry</a></td><td>A Minecraft Java Edition server in Rust, built for low RAM and ready for ported mods</td><td>31 Dec 2026</td></tr>
+  <tr><td><a href="https://github.com/glowberry-mc/glowberry">glowberry</a></td><td>A Minecraft Java Edition server in Rust, built for low RAM and ready for ported mods</td><td>1 Jan 2027</td></tr>
   <tr><td><a href="https://github.com/tommyothen/stroopy">stroopy</a></td><td>Local voice typing for Linux. Hold a key, talk, and tidy text lands at your cursor. In beta.</td><td>31 Dec 2026</td></tr>
   <tr><td><a href="https://github.com/tommyothen/uwu.land">uwu.land</a></td><td>A small front and backend for a url shortener</td><td>28 Dec 2026</td></tr>
 </table>
@@ -154,11 +154,11 @@ Glowberry is my solo project, built with agents. PRs are welcome, and so is anyo
 <summary>🔀 Latest merged pull requests</summary>
 <!-- PULL_REQUESTS:START -->
 <ul>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/766">glowberry#766</a> build(deps): update wasmtime to 51.0.2 and serde_json to 1.0.158</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/765">glowberry#765</a> ci: pin actions to exact commits and check dependencies weekly</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/764">glowberry#764</a> fix(server): spread out players on their first join</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/763">glowberry#763</a> fix(server): splash boat and cart riders when vanilla does</li>
   <li><a href="https://github.com/glowberry-mc/glowberry/pull/762">glowberry#762</a> fix(server): send mobs' silent water sounds like vanilla</li>
-  <li><a href="https://github.com/glowberry-mc/glowberry/pull/761">glowberry#761</a> perf(world): store repeated biome data once per section</li>
-  <li><a href="https://github.com/tommyothen/stroopy/pull/5">stroopy#5</a> Fix a word for good from your notes</li>
-  <li><a href="https://github.com/tommyothen/stroopy/pull/4">stroopy#4</a> Teach Stroopy what your words get heard as</li>
-  <li><a href="https://github.com/glowberry-mc/glowberry/pull/760">glowberry#760</a> test: keep vanilla's silent splashes in the steps replay</li>
 </ul>
 <!-- PULL_REQUESTS:END -->
 </details>
@@ -193,6 +193,6 @@ Glowberry is my solo project, built with agents. PRs are welcome, and so is anyo
 <!-- UPDATED:START -->
 <i>This README is updated automatically through GitHub Actions</i>
 <br/>
-<i>Last updated: 31 Dec 2026, 18:20 UTC · Checks every 6 hours</i>
+<i>Last updated: 1 Jan 2027, 06:27 UTC · Checks every 6 hours</i>
 <!-- UPDATED:END -->
 </div>
