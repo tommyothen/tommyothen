@@ -154,11 +154,11 @@ Glowberry is my solo project, built with agents. PRs are welcome, and so is anyo
 <summary>🔀 Latest merged pull requests</summary>
 <!-- PULL_REQUESTS:START -->
 <ul>
+  <li><a href="https://github.com/glowberry-mc/glowberry.dev/pull/14">glowberry.dev#14</a> docs(site): update the restart timings</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/781">glowberry#781</a> docs: update restart timings after the sky light fix</li>
   <li><a href="https://github.com/glowberry-mc/glowberry/pull/780">glowberry#780</a> perf(light): stop resending open sky after a restart</li>
   <li><a href="https://github.com/glowberry-mc/glowberry.dev/pull/13">glowberry.dev#13</a> docs(site): show the normal world RAM and startup figures</li>
   <li><a href="https://github.com/glowberry-mc/glowberry/pull/769">glowberry#769</a> docs: measure memory and startup on a normal world</li>
-  <li><a href="https://github.com/glowberry-mc/glowberry/pull/766">glowberry#766</a> build(deps): update wasmtime to 51.0.2 and serde_json to 1.0.158</li>
-  <li><a href="https://github.com/glowberry-mc/glowberry/pull/765">glowberry#765</a> ci: pin actions to exact commits and check dependencies weekly</li>
 </ul>
 <!-- PULL_REQUESTS:END -->
 </details>
@@ -193,6 +193,6 @@ Glowberry is my solo project, built with agents. PRs are welcome, and so is anyo
 <!-- UPDATED:START -->
 <i>This README is updated automatically through GitHub Actions</i>
 <br/>
-<i>Last updated: 1 Jan 2027, 18:20 UTC · Checks every 6 hours</i>
+<i>Last updated: 2 Jan 2027, 00:34 UTC · Checks every 6 hours</i>
 <!-- UPDATED:END -->
 </div>
