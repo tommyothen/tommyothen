@@ -154,11 +154,11 @@ Glowberry is my solo project, built with agents. PRs are welcome, and so is anyo
 <summary>🔀 Latest merged pull requests</summary>
 <!-- PULL_REQUESTS:START -->
 <ul>
-  <li><a href="https://github.com/glowberry-mc/glowberry.dev/pull/14">glowberry.dev#14</a> docs(site): update the restart timings</li>
-  <li><a href="https://github.com/glowberry-mc/glowberry/pull/781">glowberry#781</a> docs: update restart timings after the sky light fix</li>
-  <li><a href="https://github.com/glowberry-mc/glowberry/pull/780">glowberry#780</a> perf(light): stop resending open sky after a restart</li>
-  <li><a href="https://github.com/glowberry-mc/glowberry.dev/pull/13">glowberry.dev#13</a> docs(site): show the normal world RAM and startup figures</li>
-  <li><a href="https://github.com/glowberry-mc/glowberry/pull/769">glowberry#769</a> docs: measure memory and startup on a normal world</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/792">glowberry#792</a> fix(anvil): keep region files correct after a failed save</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/791">glowberry#791</a> fix(server): match where vanilla spawns and respawns players</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/790">glowberry#790</a> test(server): check shutdown warnings for unsaved chunks and full disks</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/789">glowberry#789</a> fix(server): resume the player death timer on rejoin</li>
+  <li><a href="https://github.com/glowberry-mc/glowberry/pull/788">glowberry#788</a> fix(server): keep the spectator chunk rule on hardcore respawn</li>
 </ul>
 <!-- PULL_REQUESTS:END -->
 </details>
@@ -193,6 +193,6 @@ Glowberry is my solo project, built with agents. PRs are welcome, and so is anyo
 <!-- UPDATED:START -->
 <i>This README is updated automatically through GitHub Actions</i>
 <br/>
-<i>Last updated: 2 Jan 2027, 07:00 UTC · Checks every 6 hours</i>
+<i>Last updated: 2 Jan 2027, 12:21 UTC · Checks every 6 hours</i>
 <!-- UPDATED:END -->
 </div>
